@@ -1,5 +1,5 @@
 /*
-  Copyright (c) 2023, Oracle and/or its affiliates.
+  Copyright (c) 2023-2026, Oracle and/or its affiliates.
 
   Licensed under the Apache License, Version 2.0 (the "License");
   you may not use this file except in compliance with the License.
@@ -23,18 +23,7 @@ export namespace extConstants {
   export const LANGUAGE_ID: string = "java";
   export const ORACLE_VSCODE_EXTENSION_ID = 'oracle.oracle-java';
   export const COMMAND_PREFIX = 'jdk';
+  export const NOTEBOOK_FILE_EXTENSION = 'ijnb';
 }
 
-export namespace jdkDownloaderConstants {
-
-  export const ORACLE_JDK_RELEASES_BASE_URL = `https://java.oraclecloud.com/currentJavaReleases`;
-
-  export const ORACLE_JDK_BASE_DOWNLOAD_URL = `https://download.oracle.com/java`;
-
-  export const ORACLE_JDK_FALLBACK_VESIONS = ['24', '21'];
-
-  export const OPEN_JDK_VERSION_DOWNLOAD_LINKS: { [key: string]: string } = {
-    "24": "https://download.java.net/java/GA/jdk24.0.2/fdc5d0102fe0414db21410ad5834341f/12/GPL/openjdk-24.0.2"
-  };  
-}
 export const NODE_WINDOWS_LABEL = "Windows_NT";

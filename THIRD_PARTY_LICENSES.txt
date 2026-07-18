@@ -1,6 +1,7 @@
+
                                  Apache License
                            Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+                        https://www.apache.org/licenses/
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
@@ -192,7 +193,7 @@
    you may not use this file except in compliance with the License.
    You may obtain a copy of the License at
 
-       http://www.apache.org/licenses/LICENSE-2.0
+       https://www.apache.org/licenses/LICENSE-2.0
 
    Unless required by applicable law or agreed to in writing, software
    distributed under the License is distributed on an "AS IS" BASIS,
@@ -206,7 +207,7 @@ covered by the Apache license. These files are refered to by licenseinfo.xml
 files which hold the license information.
 ********************************************************************************
 Apache NetBeans
-Copyright 2017-2024 The Apache Software Foundation
+Copyright 2017-2026 The Apache Software Foundation
 
 This product includes software developed at
 The Apache Software Foundation (http://www.apache.org/).
@@ -295,7 +296,7 @@ ide/modules/com-googlecode-javaewah-JavaEWAH.jar                      Apache-2.0
 ide/modules/ext/antlr-runtime-3.5.3.jar                               BSD-antlr-runtime3
 ide/modules/ext/antlr4-runtime-4.13.1.jar                             BSD-antlr-runtime4-3
 ide/modules/ext/collections-24.0.0.jar                                UPL
-ide/modules/ext/commons-compress-1.26.2.jar                           Apache-2.0
+ide/modules/ext/commons-compress-1.27.1.jar                           Apache-2.0
 ide/modules/ext/flexmark-0.64.8.jar                                   BSD-flexmark
 ide/modules/ext/flexmark-ext-anchorlink-0.64.8.jar                    BSD-flexmark
 ide/modules/ext/flexmark-ext-emoji-0.64.8.jar                         BSD-flexmark
@@ -312,7 +313,7 @@ ide/modules/ext/flexmark-util-html-0.64.8.jar                         BSD-flexma
 ide/modules/ext/flexmark-util-misc-0.64.8.jar                         BSD-flexmark
 ide/modules/ext/flexmark-util-sequence-0.64.8.jar                     BSD-flexmark
 ide/modules/ext/flexmark-util-visitor-0.64.8.jar                      BSD-flexmark
-ide/modules/ext/freemarker-2.3.33.jar                                 Apache-2.0-freemarker
+ide/modules/ext/freemarker-2.3.34.jar                                 Apache-2.0-freemarker
 ide/modules/ext/jaxb/activation.jar                                   EDL-1.0
 ide/modules/ext/jaxb/api/jaxb-api.jar                                 EDL-1.0
 ide/modules/ext/jaxb/jaxb-impl.jar                                    CDDL-1.1
@@ -320,7 +321,7 @@ ide/modules/ext/jaxb/jaxb-xjc.jar                                     CDDL-1.1-M
 ide/modules/ext/jcodings-1.0.58.jar                                   MIT-nocopyright
 ide/modules/ext/jline-24.0.0.jar                                      BSD-jline3
 ide/modules/ext/jniutils-24.0.0.jar                                   UPL
-ide/modules/ext/joni-2.2.1.jar                                        MIT-jruby
+ide/modules/ext/joni-2.2.6.jar                                        MIT-jruby
 ide/modules/ext/json-simple-1.1.1.jar                                 Apache-2.0
 ide/modules/ext/jsoup-1.15.4.jar                                      MIT-jsoup
 ide/modules/ext/junixsocket-common-2.5.1.jar                          Apache-2.0
@@ -328,20 +329,20 @@ ide/modules/ext/junixsocket-native-common-2.5.1.jar                   Apache-2.0
 ide/modules/ext/launcher-common-24.0.0.jar                            UPL
 ide/modules/ext/lucene-core-3.6.2.jar                                 Apache-2.0-lucene
 ide/modules/ext/nativeimage-24.0.0.jar                                UPL
-ide/modules/ext/org.eclipse.lsp4j-0.13.0.jar                          EPL-v20
-ide/modules/ext/org.eclipse.lsp4j.debug-0.13.0.jar                    EPL-v20
-ide/modules/ext/org.eclipse.lsp4j.generator-0.13.0.jar                EPL-v20
-ide/modules/ext/org.eclipse.lsp4j.jsonrpc-0.13.0.jar                  EPL-v20
-ide/modules/ext/org.eclipse.lsp4j.jsonrpc.debug-0.13.0.jar            EPL-v20
-ide/modules/ext/org.eclipse.tm4e.core-0.14.0.jar                      EPL-v20
-ide/modules/ext/org.eclipse.xtend.lib-2.24.0.jar                      EPL-v20
-ide/modules/ext/org.eclipse.xtend.lib.macro-2.24.0.jar                EPL-v20
-ide/modules/ext/org.eclipse.xtext.xbase.lib-2.24.0.jar                EPL-v20
+ide/modules/ext/org.eclipse.lsp4j-0.24.0.jar                          EPL-v20
+ide/modules/ext/org.eclipse.lsp4j.debug-0.24.0.jar                    EPL-v20
+ide/modules/ext/org.eclipse.lsp4j.generator-0.24.0.jar                EPL-v20
+ide/modules/ext/org.eclipse.lsp4j.jsonrpc-0.24.0.jar                  EPL-v20
+ide/modules/ext/org.eclipse.lsp4j.jsonrpc.debug-0.24.0.jar            EPL-v20
+ide/modules/ext/org.eclipse.tm4e.core-0.14.1.jar                      EPL-v20
+ide/modules/ext/org.eclipse.xtend.lib-2.32.0.jar                      EPL-v20
+ide/modules/ext/org.eclipse.xtend.lib.macro-2.32.0.jar                EPL-v20
+ide/modules/ext/org.eclipse.xtext.xbase.lib-2.32.0.jar                EPL-v20
 ide/modules/ext/polyglot-24.0.0.jar                                   UPL
 ide/modules/ext/resolver-1.2.jar                                      Apache-2.0
 ide/modules/ext/simplevalidation-swing.jar                            Apache-2.0
 ide/modules/ext/simplevalidation.jar                                  Apache-2.0
-ide/modules/ext/toml-java-13.4.1.jar                                  Apache-2.0
+ide/modules/ext/toml-java-13.4.2.jar                                  Apache-2.0
 ide/modules/ext/truffle-api-24.0.0.jar                                UPL-MIT-jcodings
 ide/modules/ext/truffle-compiler-24.0.0.jar                           UPL-MIT-jcodings
 ide/modules/ext/truffle-runtime-24.0.0.jar                            UPL-MIT-jcodings
@@ -353,10 +354,6 @@ ide/modules/lib/amd64/junixsocket-native-2.5.1.dll                    Apache-2.0
 ide/modules/lib/amd64/linux/libjunixsocket-native-2.5.1.so            Apache-2.0
 ide/modules/lib/riscv64/linux/libjunixsocket-native-2.5.1.so          Apache-2.0
 ide/modules/lib/x86_64/libjunixsocket-native-2.5.1.dylib              Apache-2.0
-ide/modules/org-eclipse-jgit-gpg-bc.jar                               EDL-1.0-jgit
-ide/modules/org-eclipse-jgit-lfs.jar                                  EDL-1.0-jgit
-ide/modules/org-eclipse-jgit-ssh-jsch.jar                             EDL-1.0-jgit
-ide/modules/org-eclipse-jgit.jar                                      EDL-1.0-jgit
 ide/modules/slf4j-api.jar                                             MIT-slf4j-22
 ide/modules/slf4j-jdk14.jar                                           MIT-slf4j-22
 java/maven/LICENSE                                                    Apache-2.0
@@ -368,33 +365,39 @@ java/maven/bin/mvn.cmd                                                Apache-2.0
 java/maven/bin/mvnDebug                                               Apache-2.0
 java/maven/bin/mvnDebug.cmd                                           Apache-2.0
 java/maven/bin/mvnyjp                                                 Apache-2.0
-java/maven/boot/plexus-classworlds-2.8.0.jar                          Apache-2.0
+java/maven/boot/plexus-classworlds-2.9.0.jar                          Apache-2.0
 java/maven/boot/plexus-classworlds.license                            Apache-2.0
 java/maven/conf/logging/simplelogger.properties                       Apache-2.0
 java/maven/conf/settings.xml                                          Apache-2.0
 java/maven/conf/toolchains.xml                                        Apache-2.0
 java/maven/lib/aopalliance-1.0.jar                                    Apache-2.0
 java/maven/lib/aopalliance.license                                    Apache-2.0
-java/maven/lib/commons-cli-1.8.0.jar                                  Apache-2.0
+java/maven/lib/asm-9.9.jar                                            BSD-INRIA
+java/maven/lib/asm.license                                            Apache-2.0
+java/maven/lib/commons-cli-1.11.0.jar                                 Apache-2.0
 java/maven/lib/commons-cli.license                                    Apache-2.0
-java/maven/lib/commons-codec-1.17.1.jar                               Apache-2.0
+java/maven/lib/commons-codec-1.20.0.jar                               Apache-2.0
 java/maven/lib/commons-codec.license                                  Apache-2.0
+java/maven/lib/error_prone_annotations-2.41.0.jar                     Apache-2.0
+java/maven/lib/error_prone_annotations.license                        Apache-2.0
 java/maven/lib/ext/README.txt                                         Apache-2.0
 java/maven/lib/ext/hazelcast/README.txt                               Apache-2.0
 java/maven/lib/ext/redisson/README.txt                                Apache-2.0
-java/maven/lib/failureaccess-1.0.2.jar                                Apache-2.0
+java/maven/lib/failureaccess-1.0.3.jar                                Apache-2.0
 java/maven/lib/failureaccess.license                                  Apache-2.0
-java/maven/lib/guava-33.2.1-jre.jar                                   Apache-2.0
+java/maven/lib/gson-2.13.2.jar                                        Apache-2.0
+java/maven/lib/gson.license                                           Apache-2.0
+java/maven/lib/guava-33.5.0-jre.jar                                   Apache-2.0
 java/maven/lib/guava.license                                          Apache-2.0
-java/maven/lib/guice-5.1.0.jar                                        Apache-2.0
+java/maven/lib/guice-5.1.0-classes.jar                                Apache-2.0
 java/maven/lib/guice.license                                          Apache-2.0
 java/maven/lib/httpclient-4.5.14.jar                                  Apache-2.0
 java/maven/lib/httpclient.license                                     Apache-2.0
 java/maven/lib/httpcore-4.4.16.jar                                    Apache-2.0
 java/maven/lib/httpcore.license                                       Apache-2.0
-java/maven/lib/jansi-2.4.1.jar                                        Apache-2.0
+java/maven/lib/jansi-2.4.2.jar                                        Apache-2.0
 java/maven/lib/jansi-native/README.txt                                Apache-2.0
-java/maven/lib/jansi-native/Windows/arm64/libjansi.so                 Apache-2.0
+java/maven/lib/jansi-native/Windows/arm64/jansi.dll                   Apache-2.0
 java/maven/lib/jansi-native/Windows/x86/jansi.dll                     Apache-2.0
 java/maven/lib/jansi-native/Windows/x86_64/jansi.dll                  Apache-2.0
 java/maven/lib/jansi.license                                          Apache-2.0
@@ -404,45 +407,45 @@ java/maven/lib/javax.inject-1.jar                                     Apache-2.0
 java/maven/lib/javax.inject.license                                   Apache-2.0
 java/maven/lib/jcl-over-slf4j-1.7.36.jar                              Apache-2.0
 java/maven/lib/jcl-over-slf4j.license                                 Apache-2.0
-java/maven/lib/maven-artifact-3.9.9.jar                               Apache-2.0
-java/maven/lib/maven-builder-support-3.9.9.jar                        Apache-2.0
-java/maven/lib/maven-compat-3.9.9.jar                                 Apache-2.0
-java/maven/lib/maven-core-3.9.9.jar                                   Apache-2.0
-java/maven/lib/maven-embedder-3.9.9.jar                               Apache-2.0
-java/maven/lib/maven-model-3.9.9.jar                                  Apache-2.0
-java/maven/lib/maven-model-builder-3.9.9.jar                          Apache-2.0
-java/maven/lib/maven-plugin-api-3.9.9.jar                             Apache-2.0
-java/maven/lib/maven-repository-metadata-3.9.9.jar                    Apache-2.0
-java/maven/lib/maven-resolver-api-1.9.22.jar                          Apache-2.0
-java/maven/lib/maven-resolver-connector-basic-1.9.22.jar              Apache-2.0
-java/maven/lib/maven-resolver-impl-1.9.22.jar                         Apache-2.0
-java/maven/lib/maven-resolver-named-locks-1.9.22.jar                  Apache-2.0
-java/maven/lib/maven-resolver-provider-3.9.9.jar                      Apache-2.0
-java/maven/lib/maven-resolver-spi-1.9.22.jar                          Apache-2.0
-java/maven/lib/maven-resolver-transport-file-1.9.22.jar               Apache-2.0
-java/maven/lib/maven-resolver-transport-http-1.9.22.jar               Apache-2.0
-java/maven/lib/maven-resolver-transport-wagon-1.9.22.jar              Apache-2.0
-java/maven/lib/maven-resolver-util-1.9.22.jar                         Apache-2.0
-java/maven/lib/maven-settings-3.9.9.jar                               Apache-2.0
-java/maven/lib/maven-settings-builder-3.9.9.jar                       Apache-2.0
+java/maven/lib/jspecify-1.0.0.jar                                     Apache-2.0
+java/maven/lib/jspecify.license                                       Apache-2.0
+java/maven/lib/maven-artifact-3.9.12.jar                              Apache-2.0
+java/maven/lib/maven-builder-support-3.9.12.jar                       Apache-2.0
+java/maven/lib/maven-compat-3.9.12.jar                                Apache-2.0
+java/maven/lib/maven-core-3.9.12.jar                                  Apache-2.0
+java/maven/lib/maven-embedder-3.9.12.jar                              Apache-2.0
+java/maven/lib/maven-model-3.9.12.jar                                 Apache-2.0
+java/maven/lib/maven-model-builder-3.9.12.jar                         Apache-2.0
+java/maven/lib/maven-plugin-api-3.9.12.jar                            Apache-2.0
+java/maven/lib/maven-repository-metadata-3.9.12.jar                   Apache-2.0
+java/maven/lib/maven-resolver-api-1.9.25.jar                          Apache-2.0
+java/maven/lib/maven-resolver-connector-basic-1.9.25.jar              Apache-2.0
+java/maven/lib/maven-resolver-impl-1.9.25.jar                         Apache-2.0
+java/maven/lib/maven-resolver-named-locks-1.9.25.jar                  Apache-2.0
+java/maven/lib/maven-resolver-provider-3.9.12.jar                     Apache-2.0
+java/maven/lib/maven-resolver-spi-1.9.25.jar                          Apache-2.0
+java/maven/lib/maven-resolver-transport-file-1.9.25.jar               Apache-2.0
+java/maven/lib/maven-resolver-transport-http-1.9.25.jar               Apache-2.0
+java/maven/lib/maven-resolver-transport-wagon-1.9.25.jar              Apache-2.0
+java/maven/lib/maven-resolver-util-1.9.25.jar                         Apache-2.0
+java/maven/lib/maven-settings-3.9.12.jar                              Apache-2.0
+java/maven/lib/maven-settings-builder-3.9.12.jar                      Apache-2.0
 java/maven/lib/maven-shared-utils-3.4.2.jar                           Apache-2.0
-java/maven/lib/maven-slf4j-provider-3.9.9.jar                         Apache-2.0
-java/maven/lib/org.eclipse.sisu.inject-0.9.0.M3.jar                   Maven-EPL-v10
+java/maven/lib/maven-slf4j-provider-3.9.12.jar                        Apache-2.0
+java/maven/lib/org.eclipse.sisu.inject-0.9.0.M4.jar                   Maven-EPL-v10
 java/maven/lib/org.eclipse.sisu.inject.license                        Apache-2.0
-java/maven/lib/org.eclipse.sisu.plexus-0.9.0.M3.jar                   Maven-EPL-v10
+java/maven/lib/org.eclipse.sisu.plexus-0.9.0.M4.jar                   Maven-EPL-v10
 java/maven/lib/org.eclipse.sisu.plexus.license                        Apache-2.0
 java/maven/lib/plexus-cipher-2.0.jar                                  Apache-2.0
 java/maven/lib/plexus-cipher.license                                  Apache-2.0
-java/maven/lib/plexus-component-annotations-2.1.0.jar                 Apache-2.0
+java/maven/lib/plexus-component-annotations-2.2.0.jar                 Apache-2.0
 java/maven/lib/plexus-component-annotations.license                   Apache-2.0
-java/maven/lib/plexus-interpolation-1.27.jar                          Apache-2.0
+java/maven/lib/plexus-interpolation-1.29.jar                          Apache-2.0
 java/maven/lib/plexus-interpolation.license                           Apache-2.0
 java/maven/lib/plexus-sec-dispatcher-2.0.jar                          Apache-2.0
 java/maven/lib/plexus-sec-dispatcher.license                          Apache-2.0
-java/maven/lib/plexus-utils-3.5.1.jar                                 Apache-2.0
+java/maven/lib/plexus-utils-3.6.0.jar                                 Apache-2.0
 java/maven/lib/plexus-utils.license                                   Apache-2.0
-java/maven/lib/plexus-xml-3.0.1.jar                                   Apache-2.0
-java/maven/lib/plexus-xml.license                                     Apache-2.0
 java/maven/lib/slf4j-api-1.7.36.jar                                   MIT-slf4j-22
 java/maven/lib/slf4j-api.license                                      Apache-2.0
 java/maven/lib/wagon-file-3.5.3.jar                                   Apache-2.0
@@ -451,40 +454,40 @@ java/maven/lib/wagon-http-shared-3.5.3.jar                            Apache-2.0
 java/maven/lib/wagon-provider-api-3.5.3.jar                           Apache-2.0
 java/modules/ext/checker-qual-3.9.1.jar                               MIT-checker
 java/modules/ext/corba/omgapi/glassfish-corba-omgapi.jar              CDDL-1.1
-java/modules/ext/discoclient-2.0.24.jar                               Apache-2.0
-java/modules/ext/eclipselink/jakarta.persistence-2.2.3.jar            EPL-v20
-java/modules/ext/eclipselink/org.eclipse.persistence.antlr-2.7.12.jar EPL-v20
-java/modules/ext/eclipselink/org.eclipse.persistence.asm-9.4.0.jar    EPL-v20
-java/modules/ext/eclipselink/org.eclipse.persistence.core-2.7.12.jar  EPL-v20
-java/modules/ext/eclipselink/org.eclipse.persistence.jpa-2.7.12.jar   EPL-v20
-java/modules/ext/eclipselink/org.eclipse.persistence.jpa.jpql-2.7.12.jar EPL-v20
-java/modules/ext/eclipselink/org.eclipse.persistence.jpa.modelgen.processor-2.7.12.jar EPL-v20
-java/modules/ext/eclipselink/org.eclipse.persistence.moxy-2.7.12.jar  EPL-v20
-java/modules/ext/jdktools-11.0.11.jar                                 Apache-2.0
+java/modules/ext/discoclient-2.0.39.jar                               Apache-2.0
+java/modules/ext/eclipselink/jakarta.persistence-2.2.3.jar            EPL-v10-eclipselink
+java/modules/ext/eclipselink/org.eclipse.persistence.antlr-2.7.12.jar EPL-v10-eclipselink
+java/modules/ext/eclipselink/org.eclipse.persistence.asm-9.4.0.jar    EPL-v10-eclipselink
+java/modules/ext/eclipselink/org.eclipse.persistence.core-2.7.12.jar  EPL-v10-eclipselink
+java/modules/ext/eclipselink/org.eclipse.persistence.jpa-2.7.12.jar   EPL-v10-eclipselink
+java/modules/ext/eclipselink/org.eclipse.persistence.jpa.jpql-2.7.12.jar EPL-v10-eclipselink
+java/modules/ext/eclipselink/org.eclipse.persistence.jpa.modelgen.processor-2.7.12.jar EPL-v10-eclipselink
+java/modules/ext/eclipselink/org.eclipse.persistence.moxy-2.7.12.jar  EPL-v10-eclipselink
+java/modules/ext/jdktools-11.0.19.jar                                 Apache-2.0
 java/modules/ext/maven/indexer-core-7.1.5.jar                         Apache-2.0
 java/modules/ext/maven/javax.annotation-api-1.3.2.jar                 CDDL-1.1
 java/modules/ext/maven/jdom2-2.0.6.1.jar                              BSD-JDOM
-java/modules/ext/maven/lucene-analysis-common-9.12.0.jar              Apache-2.0-lucene2
-java/modules/ext/maven/lucene-backward-codecs-9.12.0.jar              Apache-2.0-lucene2
-java/modules/ext/maven/lucene-core-9.12.0.jar                         Apache-2.0-lucene2
-java/modules/ext/maven/lucene-highlighter-9.12.0.jar                  Apache-2.0-lucene2
-java/modules/ext/maven/lucene-queryparser-9.12.0.jar                  Apache-2.0-lucene2
+java/modules/ext/maven/lucene-analysis-common-9.12.1.jar              Apache-2.0-lucene2
+java/modules/ext/maven/lucene-backward-codecs-9.12.1.jar              Apache-2.0-lucene2
+java/modules/ext/maven/lucene-core-9.12.1.jar                         Apache-2.0-lucene2
+java/modules/ext/maven/lucene-highlighter-9.12.1.jar                  Apache-2.0-lucene2
+java/modules/ext/maven/lucene-queryparser-9.12.1.jar                  Apache-2.0-lucene2
 java/modules/ext/maven/maven-dependency-tree-2.2.jar                  Apache-2.0
 java/modules/ext/maven/search-api-7.1.5.jar                           Apache-2.0
 java/modules/ext/maven/search-backend-smo-7.1.5.jar                   Apache-2.0
-java/modules/ext/nb-javac-jdk-24-29-api.jar                           GPL-2-CP
-java/modules/ext/nb-javac-jdk-24-29.jar                               GPL-2-CP
-java/modules/ext/org.eclipse.lsp4j-0.13.0.jar                         EPL-v20
-java/modules/ext/org.eclipse.lsp4j.debug-0.13.0.jar                   EPL-v20
-java/modules/ext/org.eclipse.lsp4j.generator-0.13.0.jar               EPL-v20
-java/modules/ext/org.eclipse.lsp4j.jsonrpc-0.13.0.jar                 EPL-v20
-java/modules/ext/org.eclipse.lsp4j.jsonrpc.debug-0.13.0.jar           EPL-v20
-java/modules/ext/org.eclipse.xtend.lib-2.24.0.jar                     EPL-v20
-java/modules/ext/org.eclipse.xtend.lib.macro-2.24.0.jar               EPL-v20
-java/modules/ext/org.eclipse.xtext.xbase.lib-2.24.0.jar               EPL-v20
-platform/core/asm-9.7.1.jar                                           BSD-INRIA
-platform/core/asm-commons-9.7.1.jar                                   BSD-INRIA
-platform/core/asm-tree-9.7.1.jar                                      BSD-INRIA
+java/modules/ext/nb-javac-jdk-26-27-api.jar                           GPL-2-CP
+java/modules/ext/nb-javac-jdk-26-27.jar                               GPL-2-CP
+java/modules/ext/org.eclipse.lsp4j-0.24.0.jar                         EPL-v20
+java/modules/ext/org.eclipse.lsp4j.debug-0.24.0.jar                   EPL-v20
+java/modules/ext/org.eclipse.lsp4j.generator-0.24.0.jar               EPL-v20
+java/modules/ext/org.eclipse.lsp4j.jsonrpc-0.24.0.jar                 EPL-v20
+java/modules/ext/org.eclipse.lsp4j.jsonrpc.debug-0.24.0.jar           EPL-v20
+java/modules/ext/org.eclipse.xtend.lib-2.32.0.jar                     EPL-v20
+java/modules/ext/org.eclipse.xtend.lib.macro-2.32.0.jar               EPL-v20
+java/modules/ext/org.eclipse.xtext.xbase.lib-2.32.0.jar               EPL-v20
+platform/core/asm-9.9.jar                                             BSD-INRIA
+platform/core/asm-commons-9.9.jar                                     BSD-INRIA
+platform/core/asm-tree-9.9.jar                                        BSD-INRIA
 platform/docs/junit-4.13.2-javadoc.jar                                EPL-v10
 platform/docs/junit-4.13.2-sources.jar                                EPL-v10
 platform/docs/junit-jupiter-api-5.10.3-javadoc.jar                    EPL-v20
@@ -493,27 +496,32 @@ platform/docs/junit-jupiter-engine-5.10.3-javadoc.jar                 EPL-v20
 platform/docs/junit-jupiter-engine-5.10.3-sources.jar                 EPL-v20
 platform/docs/junit-jupiter-params-5.10.3-javadoc.jar                 EPL-v20
 platform/docs/junit-jupiter-params-5.10.3-sources.jar                 EPL-v20
-platform/docs/testng-6.13.1-javadoc.jar                               Apache-2.0+MIT+testng
+platform/docs/opentest4j-1.3.0-javadoc.jar                            Apache-2.0
+platform/docs/opentest4j-1.3.0-sources.jar                            Apache-2.0
+platform/docs/testng-7.11.0-javadoc.jar                               Apache-2.0+MIT+testng
 platform/lib/nbexec.dll                                               Apache-2.0
 platform/lib/nbexec.exe                                               Apache-2.0
 platform/lib/nbexec64.dll                                             Apache-2.0
 platform/lib/nbexec64.exe                                             Apache-2.0
-platform/modules/ext/commons-io-2.16.1.jar                            Apache-2.0
-platform/modules/ext/flatlaf-3.5.2.jar                                Apache-2.0
+platform/modules/ext/commons-io-2.18.0.jar                            Apache-2.0
+platform/modules/ext/flatlaf-3.6.2.jar                                Apache-2.0
 platform/modules/ext/hamcrest-core-1.3.jar                            BSD-hamcrest
-platform/modules/ext/jcommander-1.78.jar                              Apache-2.0
+platform/modules/ext/jcommander-1.85.jar                              Apache-2.0
 platform/modules/ext/jersey2/jakarta.inject-2.6.1.jar                 EPL-v20
-platform/modules/ext/jna-5.14.0.jar                                   Apache-2.0
-platform/modules/ext/jna-platform-5.14.0.jar                          Apache-2.0
-platform/modules/ext/jsvg-1.6.1.jar                                   MIT-jsvg
+platform/modules/ext/jna-5.17.0.jar                                   Apache-2.0
+platform/modules/ext/jna-platform-5.17.0.jar                          Apache-2.0
+platform/modules/ext/jsvg-1.7.1.jar                                   MIT-jsvg
 platform/modules/ext/junit-4.13.2.jar                                 EPL-v10
 platform/modules/ext/junit-jupiter-api-5.10.3.jar                     EPL-v20
 platform/modules/ext/junit-jupiter-engine-5.10.3.jar                  EPL-v20
 platform/modules/ext/junit-jupiter-params-5.10.3.jar                  EPL-v20
+platform/modules/ext/opentest4j-1.3.0.jar                             Apache-2.0
 platform/modules/ext/org.eclipse.osgi_3.9.1.nb9.jar                   OSGi
 platform/modules/ext/osgi.cmpn-7.0.0.jar                              Apache-2.0
 platform/modules/ext/osgi.core-8.0.0.jar                              Apache-2.0
-platform/modules/ext/testng-6.14.3.jar                                Apache-2.0+MIT+testng
+platform/modules/ext/slf4j-api-2.0.17.jar                             MIT-slf4j-22
+platform/modules/ext/testng-7.11.0.jar                                Apache-2.0+MIT+testng
+platform/modules/ext/testng-ant-1.0.0.jar                             Apache-2.0
 platform/modules/lib/aarch64/jnidispatch-nb.dll                       Apache-2.0
 platform/modules/lib/aarch64/libjnidispatch-nb.jnilib                 Apache-2.0
 platform/modules/lib/aarch64/linux/libjnidispatch-nb.so               Apache-2.0
@@ -523,6 +531,7 @@ platform/modules/lib/flatlaf-windows-arm64.dll                        Apache-2.0
 platform/modules/lib/flatlaf-windows-x86.dll                          Apache-2.0
 platform/modules/lib/flatlaf-windows-x86_64.dll                       Apache-2.0
 platform/modules/lib/i386/linux/libjnidispatch-nb.so                  Apache-2.0
+platform/modules/lib/libflatlaf-linux-arm64.so                        Apache-2.0
 platform/modules/lib/libflatlaf-linux-x86_64.so                       Apache-2.0
 platform/modules/lib/libflatlaf-macos-arm64.dylib                     Apache-2.0
 platform/modules/lib/libflatlaf-macos-x86_64.dylib                    Apache-2.0
@@ -839,7 +848,9 @@ ide/languages.hcl/src/org/netbeans/modules/languages/hcl/resources/terraform.png
 ide/markdown/src/org/netbeans/modules/markdown/markdown.png                                                                          CC0-v10          
 ide/markdown/src/org/netbeans/modules/markdown/markdown.tmLanguage.json                                                         MIT-markdown          
 ide/schema2beans/src/org/netbeans/modules/schema2beansdev/xmlschema.xsd                                                                 W3C2          
-ide/web.browser.api/src/org/netbeans/modules/web/browser/ui/resources/browser_chrome_16x.png                                        CDDL-1.0          
+ide/texttools/src/org/netbeans/modules/texttools/accessories-text-editor.svg                                            PublicDomain-TangoProject
+ide/texttools/src/org/netbeans/modules/texttools/accessories-text-editor.png                                            PublicDomain-TangoProject
+ide/web.browser.api/src/org/netbeans/modules/web/browser/ui/resources/browser_chrome_16x.png                                        CDDL-1.0
 ide/web.browser.api/src/org/netbeans/modules/web/browser/ui/resources/browser_chrome_24x.png                                        CDDL-1.0          
 ide/web.browser.api/src/org/netbeans/modules/web/browser/ui/resources/browser_chromium_16x.png                                      CDDL-1.0          
 ide/web.browser.api/src/org/netbeans/modules/web/browser/ui/resources/browser_chromium_24x.png                                      CDDL-1.0          
@@ -875,8 +886,6 @@ java/j2ee.persistence/src/org/netbeans/modules/j2ee/persistence/dd/resources/orm
 java/j2ee.persistence/src/org/netbeans/modules/j2ee/persistence/dd/resources/orm_3_2.xsd                                             EDL-1.0         6
 java/j2ee.persistence/src/org/netbeans/modules/j2ee/persistence/dd/resources/persistence_3_0.xsd                                     EDL-1.0         6
 java/j2ee.persistence/src/org/netbeans/modules/j2ee/persistence/dd/resources/persistence_3_2.xsd                                     EDL-1.0         6
-java/java.lsp.server/vscode/syntaxes/java.tmLanguage.json                                                                   MIT-java-grammar          
-java/java.lsp.server/vscode/language-configuration.json                                                                           MIT-vscode          
 java/junit.ui/src/org/netbeans/modules/junit/ui/resources/junit5-logo.png                                                            EPL-v20          
 java/languages.antlr/src/org/antlr/parser/antlr3/g4/ANTLRv3Lexer.g4                                                       BSD-antlr4-grammar          
 java/languages.antlr/src/org/antlr/parser/antlr3/g4/ANTLRv3Parser.g4                                                      BSD-antlr4-grammar          
@@ -1731,125 +1740,48 @@ dmccann - December 22/2010 - 2.3 - Initial implementation
 ========================= Apache-2.0 =========================
 
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
+Apache NetBeans
+Copyright 2017-2026 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+The code is based on NetBeans, that has been kindly donated to the Apache
+Software Foundation by Oracle.
+
+The code was Copyright 1997-2016 Oracle and/or its affiliates.  The Initial
+Developer of the Original Software was Sun Microsystems, Inc. Portions
+Copyright 1997-2006 Sun Microsystems, Inc.
+
+===
 Gradle Inc.'s Gradle Tooling API
-Copyright 2007-2024 Gradle Inc.
+Copyright 2007-2026 Gradle Inc.
 
 This product includes software developed at
 Gradle Inc. (https://gradle.org/).
 
 This product includes/uses SLF4J (https://www.slf4j.org/)
-developed by QOS.ch, 2004-2024
+developed by QOS.ch, 2004-2025
 
-
-Apache Commons Codec
-Copyright 2002-2024 The Apache Software Foundation
-
-
-junixsocket
-
-Copyright 2009-2021 Christian Kohlschütter
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-
-
-JDKTools version 11.0.11
-
+===
+JDKTools version 11.0.19
 Copyright 2022 Gerrit Grunwald.
 
-
-Maven :: Indexer Core
-Copyright 2002-2023 The Apache Software Foundation
-
-This product contains software developed by Sonatype, Inc and Licensed to the Apache Software Foundation via a Software Grant.
-Copyright 2007-2010 Sonatype, Inc.
-
-
-Apache XML Graphics Commons
-Copyright 2006-2021 The Apache Software Foundation
-
-
-Apache Commons Compress
-Copyright 2002-2023 The Apache Software Foundation
-
----
-
-The files in the package org.apache.commons.compress.archivers.sevenz
-were derived from the LZMA SDK, version 9.20 (C/ and CPP/7zip/),
-which has been placed in the public domain:
-
-"LZMA SDK is placed in the public domain." (http://www.7-zip.org/sdk.html)
-
----
-
-The test file lbzip2_32767.bz2 has been copied from libbzip2's source
-repository:
-
-This program, "bzip2", the associated library "libbzip2", and all
-documentation, are copyright (C) 1996-2019 Julian R Seward.  All
-rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions
-are met:
-
-1. Redistributions of source code must retain the above copyright
-   notice, this list of conditions and the following disclaimer.
-
-2. The origin of this software must not be misrepresented; you must 
-   not claim that you wrote the original software.  If you use this 
-   software in a product, an acknowledgment in the product 
-   documentation would be appreciated but is not required.
-
-3. Altered source versions must be plainly marked as such, and must
-   not be misrepresented as being the original software.
-
-4. The name of the author may not be used to endorse or promote 
-   products derived from this software without specific prior written 
-   permission.
-
-THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS
-OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
-ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
-DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE
-GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
-INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
-WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
-NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-Julian Seward, jseward@acm.org
-
-Apache Commons Lang
-Copyright 2001-2021 The Apache Software Foundation
-
-
+===
 ValidationAPI version 1.14.1
-
 Copyright 2010-2019 Tim Boudreau
 
-
+===
 Apache Maven Distribution
 Copyright 2001-2023 The Apache Software Foundation
 
 This software bundles the following NOTICE files from third party library providers:
 
-META-INF/NOTICE in archive lib/guice-5.1.0.jar
+META-INF/NOTICE in archive lib/guice-5.1.0-classes.jar
 Google Guice - Core Library
 Copyright 2006-2022 Google, Inc.
 
-META-INF/NOTICE in archive lib/plexus-utils-3.5.1.jar and lib/plexus-xml-3.0.0.jar
+META-INF/NOTICE in archive lib/plexus-utils-3.6.0.jar
 This product includes software developed by the Indiana University
  Extreme! Lab (http://www.extreme.indiana.edu/).
 This product includes software developed by
@@ -1859,7 +1791,7 @@ javolution (http://javolution.org/).
 This product includes software developed by
 Rome (https://rome.dev.java.net/).
 
-about.html in archive lib/org.eclipse.sisu.inject-0.9.0.M3.jar
+about.html in archive lib/org.eclipse.sisu.inject-0.9.0.M4.jar
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
@@ -1938,7 +1870,78 @@ THE POSSIBILITY OF SUCH DAMAGE.
 </body>
 </html>
 
+===
+Apache Commons Compress
+Copyright 2002-2023 The Apache Software Foundation
 
+---
+
+The files in the package org.apache.commons.compress.archivers.sevenz
+were derived from the LZMA SDK, version 9.20 (C/ and CPP/7zip/),
+which has been placed in the public domain:
+
+"LZMA SDK is placed in the public domain." (http://www.7-zip.org/sdk.html)
+
+---
+
+The test file lbzip2_32767.bz2 has been copied from libbzip2's source
+repository:
+
+This program, "bzip2", the associated library "libbzip2", and all
+documentation, are copyright (C) 1996-2019 Julian R Seward.  All
+rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. The origin of this software must not be misrepresented; you must 
+   not claim that you wrote the original software.  If you use this 
+   software in a product, an acknowledgment in the product 
+   documentation would be appreciated but is not required.
+
+3. Altered source versions must be plainly marked as such, and must
+   not be misrepresented as being the original software.
+
+4. The name of the author may not be used to endorse or promote 
+   products derived from this software without specific prior written 
+   permission.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS
+OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE
+GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Julian Seward, jseward@acm.org
+
+===
+junixsocket
+
+Copyright 2009-2021 Christian Kohlschütter
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+===
 Apache XML Commons Resolver
 Copyright 2006 The Apache Software Foundation.
 
@@ -1946,14 +1949,35 @@ Portions of this code are derived from classes placed in the
 public domain by Arbortext on 10 Apr 2000. See:
 http://www.arbortext.com/customer_support/updates_and_technical_notes/catalogs/docs/README.htm
 
+===
+Maven :: Indexer Core
+Copyright 2002-2023 The Apache Software Foundation
 
-Apache Commons Logging
-Copyright 2001-2024 The Apache Software Foundation
-
-
+===
 Apache Commons IO
 Copyright 2002-2024 The Apache Software Foundation
 
+===
+Apache Commons Codec
+Copyright 2002-2024 The Apache Software Foundation
+
+===
+Apache Commons Lang
+Copyright 2001-2025 The Apache Software Foundation
+
+===
+Apache Commons Logging
+Copyright 2001-2024 The Apache Software Foundation
+
+===
+Kotlin Compiler
+Copyright 2010-2019 JetBrains s.r.o and respective authors and developers
+
+===
+src/org/netbeans/swing/plaf/util/SmoothScrollPaneUI.java
+This software includes code from IntelliJ IDEA Community Edition
+Copyright (C) JetBrains s.r.o.
+https://www.jetbrains.com/idea/
 
 ====== license text follows
 
@@ -2165,13 +2189,13 @@ Copyright 2002-2024 The Apache Software Foundation
 ========================= Apache-2.0+MIT+testng =========================
 
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
-JCommander Copyright Notices 
+JCommander Copyright Notices
 ============================
 
 Copyright 2010 Cedric Beust <cedric@beust.com>
 
-
 ====== license text follows
+
 Parts of this work are licensed:
 
 The MIT License (MIT)
@@ -2416,14 +2440,14 @@ Parts of this work are licensed:
 
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
 Apache Ant
-Copyright 1999-2023 The Apache Software Foundation
+Copyright 1999-2024 The Apache Software Foundation
 
 The <sync> task is based on code Copyright (c) 2002, Landmark
 Graphics Corp that has been kindly donated to the Apache Software
 Foundation.
 
-
 ====== license text follows
+
 /*
  *                                 Apache License
  *                           Version 2.0, January 2004
@@ -2705,7 +2729,6 @@ David Megginson, david@megginson.com
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
 Apache FreeMarker
 Copyright 2015-2018 The Apache Software Foundation
-
 
 ====== license text follows
 
@@ -3170,9 +3193,10 @@ THE SOFTWARE.
 ===
 ======
 ========================= Apache-2.0-lucene =========================
+
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
 Apache Lucene
-Copyright 2012 The Apache Software Foundation
+Copyright 2019 The Apache Software Foundation
 
 The snowball stemmers in
   contrib/analyzers/common/src/java/net/sf/snowball
@@ -3221,12 +3245,17 @@ stopword list that is BSD-licensed created by the Carrot2 project. The file resi
 in contrib/analyzers/stempel/src/resources/org/apache/lucene/analysis/pl/stopwords.txt.
 See http://project.carrot2.org/license.html.
 
+Includes lib/servlet-api-2.4.jar from  Apache Tomcat
+Includes lib/ant-1.7.1.jar and lib/ant-junit-1.7.1.jar from Apache Ant
+Includes contrib/queries/lib/jakarta-regexp-1.4.jar from Apache Jakarta Regexp
 Includes software from other Apache Software Foundation projects,
 including, but not limited to:
- - Apache Ant
- - Apache Jakarta Regexp
- - Commons Compress
- - Xerces
+ - Commons Beanutils (contrib/benchmark/lib/commons-beanutils-1.7.0.jar)
+ - Commons Collections (contrib/benchmark/lib/commons-collections-3.1.jar)
+ - Commons Compress (contrib/benchmark/lib/commons-compress-1.0.jar)
+ - Commons Digester (contrib/benchmark/lib/commons-digester-1.7.jar)
+ - Commons Logging (contrib/benchmark/lib/commons-logging-1.0.4.jar)
+ - Xerces (contrib/benchmark/lib/xercesImpl-2.9.1-patched-XERCESJ-1257.jar)
 
 The SmartChineseAnalyzer source code (under contrib/analyzers) was
 provided by Xiaoping Gao and copyright 2009 by www.imdict.net.
@@ -3251,97 +3280,17 @@ the Apache CXF project and is Apache License 2.0.
 The Google Code Prettify is Apache License 2.0.
 See http://code.google.com/p/google-code-prettify/
 
-JUnit (junit-4.10) is licensed under the Common Public License v. 1.0
+JUnit (under lib/junit-4.7.jar) is licensed under the Common Public License v. 1.0
 See http://junit.sourceforge.net/cpl-v10.html
+
+JLine (under contrib/lucli/lib/jline.jar) is licensed under the BSD License.
+See http://jline.sourceforge.net/
 
 This product includes code (JaspellTernarySearchTrie) from Java Spelling Checking Package (jaspell): http://jaspell.sourceforge.net/
 License: The BSD License (http://www.opensource.org/licenses/bsd-license.php)
 
-===========================================================================
-Kuromoji Japanese Morphological Analyzer - Apache Lucene Integration
-===========================================================================
-
-This software includes a binary and/or source version of data from
-
-  mecab-ipadic-2.7.0-20070801
-
-which can be obtained from
-
-  http://atilika.com/releases/mecab-ipadic/mecab-ipadic-2.7.0-20070801.tar.gz
-
-or
-
-  http://jaist.dl.sourceforge.net/project/mecab/mecab-ipadic/2.7.0-20070801/mecab-ipadic-2.7.0-20070801.tar.gz
-
-===========================================================================
-mecab-ipadic-2.7.0-20070801 Notice
-===========================================================================
-
-Nara Institute of Science and Technology (NAIST),
-the copyright holders, disclaims all warranties with regard to this
-software, including all implied warranties of merchantability and
-fitness, in no event shall NAIST be liable for
-any special, indirect or consequential damages or any damages
-whatsoever resulting from loss of use, data or profits, whether in an
-action of contract, negligence or other tortuous action, arising out
-of or in connection with the use or performance of this software.
-
-A large portion of the dictionary entries
-originate from ICOT Free Software.  The following conditions for ICOT
-Free Software applies to the current dictionary as well.
-
-Each User may also freely distribute the Program, whether in its
-original form or modified, to any third party or parties, PROVIDED
-that the provisions of Section 3 ("NO WARRANTY") will ALWAYS appear
-on, or be attached to, the Program, which is distributed substantially
-in the same form as set out herein and that such intended
-distribution, if actually made, will neither violate or otherwise
-contravene any of the laws and regulations of the countries having
-jurisdiction over the User or the intended distribution itself.
-
-NO WARRANTY
-
-The program was produced on an experimental basis in the course of the
-research and development conducted during the project and is provided
-to users as so produced on an experimental basis.  Accordingly, the
-program is provided without any warranty whatsoever, whether express,
-implied, statutory or otherwise.  The term "warranty" used herein
-includes, but is not limited to, any warranty of the quality,
-performance, merchantability and fitness for a particular purpose of
-the program and the nonexistence of any infringement or violation of
-any right of any third party.
-
-Each user of the program will agree and understand, and be deemed to
-have agreed and understood, that there is no warranty whatsoever for
-the program and, accordingly, the entire risk arising from or
-otherwise connected with the program is assumed by the user.
-
-Therefore, neither ICOT, the copyright holder, or any other
-organization that participated in or was otherwise related to the
-development of the program and their respective officials, directors,
-officers and other employees shall be held liable for any and all
-damages, including, without limitation, general, special, incidental
-and consequential damages, arising out of or otherwise in connection
-with the use or inability to use the program or any product, material
-or result produced or otherwise obtained by using the program,
-regardless of whether they have been advised of, or otherwise had
-knowledge of, the possibility of such damages at any time during the
-project or thereafter.  Each user will be deemed to have agreed to the
-foregoing by his or her commencement of use of the program.  The term
-"use" as used herein includes, but is not limited to, the use,
-modification, copying and distribution of the program and the
-production of secondary products from the program.
-
-In the case where the program, whether in its original form or
-modified, was distributed or delivered to or received by a user from
-any person, organization or entity other than ICOT, unless it makes or
-grants independently of ICOT any specific warranty to the user in
-writing, such person, organization or entity, will also be exempted
-from and not be held liable to the user for any such damages as noted
-above as far as the program is concerned.
-
-
 ====== license text follows
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -3681,6 +3630,7 @@ SUCH DAMAGE.
 ===
 ======
 ========================= Apache-2.0-lucene2 =========================
+
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
 Apache Lucene
 Copyright 2001-2022 The Apache Software Foundation
@@ -3782,9 +3732,6 @@ developed by Dawid Weiss and Marcin Miłkowski
 (https://github.com/morfologik/morfologik-stemming) and uses
 data from the BSD-licensed dictionary of Polish (SGJP, http://sgjp.pl/morfeusz/).
 
-Servlet-api.jar and javax.servlet-*.jar are under the CDDL license, the original
-source code for this can be found at http://www.eclipse.org/jetty/downloads.php
-
 ===========================================================================
 Kuromoji Japanese Morphological Analyzer - Apache Lucene Integration
 ===========================================================================
@@ -3880,8 +3827,8 @@ which can be obtained from
 
   https://bitbucket.org/eunjeon/mecab-ko-dic/downloads/mecab-ko-dic-2.1.1-20180720.tar.gz
 
-
 ====== license text follows
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -4474,12 +4421,13 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” 
 ===
 ======
 ========================= BSD-JDOM =========================
+
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
 This product includes software developed by the
 JDOM Project (http://www.jdom.org/).
 
-
 ====== license text follows
+
 /*-- 
 
  Copyright (C) 2000-2012 Jason Hunter & Brett McLaughlin.
@@ -4881,6 +4829,13 @@ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ===
 ======
 ========================= CC-BY-SA-3.0 =========================
+
+====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
+Original image from the Jenkins project (https://jenkins.io/):
+https://github.com/jenkins-infra/jenkins.io/blob/master/content/images/logos/jenkins/jenkins.svg
+(placed on square background, rendered to 16x16px with inkscape)
+
+====== license text follows
 
 Creative Commons Legal Code
 
@@ -6567,100 +6522,13 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ===
 ======
-========================= EDL-1.0-jgit =========================
-
-Eclipse Distribution License - v 1.0
-
-Copyright (c) 2007, Eclipse Foundation, Inc. and its licensors.
-
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without modification,
-are permitted provided that the following conditions are met:
-
-    * Redistributions of source code must retain the above copyright notice,
-      this list of conditions and the following disclaimer.
-    * Redistributions in binary form must reproduce the above copyright notice,
-      this list of conditions and the following disclaimer in the documentation
-      and/or other materials provided with the distribution.
-    * Neither the name of the Eclipse Foundation, Inc. nor the names of its
-      contributors may be used to endorse or promote products derived from this
-      software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
-SHA-1 UbcCheck - MIT
-
-Copyright (c) 2017:
-
-Marc Stevens
-Cryptology Group
-Centrum Wiskunde & Informatica
-P.O. Box 94079, 1090 GB Amsterdam, Netherlands
-marc@marc-stevens.nl
-
-
-Dan Shumow
-Microsoft Research
-danshu@microsoft.com
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included
-in all copies or substantial portions of the Software.
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-org.eclipse.jgit.gpg.bc.internal.keys.SExprParser - MIT
-
-Copyright (c) 2000-2021 The Legion of the Bouncy Castle Inc.
-(https://www.bouncycastle.org)
-
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software
-and associated documentation files (the "Software"), to deal in the Software without restriction,
-including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so,
-subject to the following conditions:
-
-
-The above copyright notice and this permission notice shall be included in all copies or substantial
-portions of the Software.
-
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
-INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
-PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-
-===
-======
 ========================= EPL-v10 =========================
+
+====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
+This product includes/uses JaCoCo Core (https://www.jacoco.org/)
+developed by EclEmma Project, 2006-2021
+
+====== license text follows
 
 Eclipse Public License - v 1.0
 
@@ -6749,6 +6617,272 @@ All Recipient's rights under this Agreement shall terminate if it fails to compl
 Everyone is permitted to copy and distribute copies of this Agreement, but in order to avoid inconsistency the Agreement is copyrighted and may only be modified in the following manner. The Agreement Steward reserves the right to publish new versions (including revisions) of this Agreement from time to time. No one other than the Agreement Steward has the right to modify this Agreement. The Eclipse Foundation is the initial Agreement Steward. The Eclipse Foundation may assign the responsibility to serve as the Agreement Steward to a suitable separate entity. Each new version of the Agreement will be given a distinguishing version number. The Program (including Contributions) may always be distributed subject to the version of the Agreement under which it was received. In addition, after a new version of the Agreement is published, Contributor may elect to distribute the Program (including its Contributions) under the new version. Except as expressly stated in Sections 2(a) and 2(b) above, Recipient receives no rights or licenses to the intellectual property of any Contributor under this Agreement, whether expressly, by implication, estoppel or otherwise. All rights in the Program not expressly granted under this Agreement are reserved.
 
 This Agreement is governed by the laws of the State of New York and the intellectual property laws of the United States of America. No party to this Agreement will bring a legal action under this Agreement more than one year after the cause of action arose. Each party waives its rights to a jury trial in any resulting litigation.
+
+
+===
+======
+========================= EPL-v10-eclipselink =========================
+
+Use of EclipseLink version 2.7.12 is governed by the terms of the license below:
+
+License
+
+The Eclipse Foundation makes available all content in this plug-in ("Content").
+Unless otherwise indicated below, the Content is provided to you under the terms
+and conditions of the Eclipse Public License Version 1.0 ("EPL") and Eclipse
+Distribution License Version 1.0 (“EDL”). For purposes of the EPL, "Program"
+will mean the Content.
+
+If you did not receive this Content directly from the Eclipse Foundation, the
+Content is being redistributed by another party ("Redistributor") and different
+terms and conditions may apply to your use of any object code in the Content.
+Check the Redistributor’s license that was provided with the Content. If no such
+license exists, contact the Redistributor. Unless otherwise indicated below, the
+terms and conditions of the EPL and EDL still apply to any source code in the
+Content and such source code may be obtained at http://www.eclipse.org.
+
+Eclipse Public License - v 1.0
+
+THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE PUBLIC
+LICENSE ("AGREEMENT"). ANY USE, REPRODUCTION OR DISTRIBUTION OF THE PROGRAM
+CONSTITUTES RECIPIENT'S ACCEPTANCE OF THIS AGREEMENT.
+
+1. DEFINITIONS
+
+"Contribution" means:
+
+a) in the case of the initial Contributor, the initial code and documentation
+distributed under this Agreement, and
+b) in the case of each subsequent Contributor:
+
+i) changes to the Program, and
+
+ii) additions to the Program;
+
+where such changes and/or additions to the Program originate from and are
+distributed by that particular Contributor. A Contribution 'originates' from a
+Contributor if it was added to the Program by such Contributor itself or anyone
+acting on such Contributor's behalf. Contributions do not include additions to
+the Program which: (i) are separate modules of software distributed in
+conjunction with the Program under their own license agreement, and (ii) are not
+derivative works of the Program.
+
+"Contributor" means any person or entity that distributes the Program.
+
+"Licensed Patents" mean patent claims licensable by a Contributor which are
+necessarily infringed by the use or sale of its Contribution alone or when
+combined with the Program.
+
+"Program" means the Contributions distributed in accordance with this Agreement.
+
+"Recipient" means anyone who receives the Program under this Agreement,
+including all Contributors.
+
+2. GRANT OF RIGHTS
+
+a) Subject to the terms of this Agreement, each Contributor hereby grants
+Recipient a non-exclusive, worldwide, royalty-free copyright license to
+reproduce, prepare derivative works of, publicly display, publicly perform,
+distribute and sublicense the Contribution of such Contributor, if any, and such
+derivative works, in source code and object code form.
+
+b) Subject to the terms of this Agreement, each Contributor hereby grants
+Recipient a non-exclusive, worldwide, royalty-free patent license under Licensed
+Patents to make, use, sell, offer to sell, import and otherwise transfer the
+Contribution of such Contributor, if any, in source code and object code form.
+This patent license shall apply to the combination of the Contribution and the
+Program if, at the time the Contribution is added by the Contributor, such
+addition of the Contribution causes such combination to be covered by the
+Licensed Patents. The patent license shall not apply to any other combinations
+which include the Contribution. No hardware per se is licensed hereunder.
+
+c) Recipient understands that although each Contributor grants the licenses to
+its Contributions set forth herein, no assurances are provided by any
+Contributor that the Program does not infringe the patent or other intellectual
+property rights of any other entity. Each Contributor disclaims any liability to
+Recipient for claims brought by any other entity based on infringement of
+intellectual property rights or otherwise. As a condition to exercising the
+rights and licenses granted hereunder, each Recipient hereby assumes sole
+responsibility to secure any other intellectual property rights needed, if any.
+For example, if a third party patent license is required to allow Recipient to
+distribute the Program, it is Recipient's responsibility to acquire that license
+before distributing the Program.
+
+d) Each Contributor represents that to its knowledge it has sufficient copyright
+rights in its Contribution, if any, to grant the copyright license set forth in
+this Agreement.
+
+3. REQUIREMENTS
+
+A Contributor may choose to distribute the Program in object code form under its
+own license agreement, provided that:
+
+a) it complies with the terms and conditions of this Agreement; and
+
+b) its license agreement:
+
+i) effectively disclaims on behalf of all Contributors all warranties and
+conditions, express and implied, including warranties or conditions of title and
+non-infringement, and implied warranties or conditions of merchantability and
+fitness for a particular purpose;
+
+ii) effectively excludes on behalf of all Contributors all liability for
+damages, including direct, indirect, special, incidental and consequential
+damages, such as lost profits;
+
+iii) states that any provisions which differ from this Agreement are offered by
+that Contributor alone and not by any other party; and
+
+iv) states that source code for the Program is available from such Contributor,
+and informs licensees how to obtain it in a reasonable manner on or through a
+medium customarily used for software exchange.
+
+When the Program is made available in source code form:
+
+a) it must be made available under this Agreement; and
+
+b) a copy of this Agreement must be included with each copy of the Program.
+
+Contributors may not remove or alter any copyright notices contained within the
+Program.
+
+Each Contributor must identify itself as the originator of its Contribution, if
+any, in a manner that reasonably allows subsequent Recipients to identify the
+originator of the Contribution.
+
+4. COMMERCIAL DISTRIBUTION
+
+Commercial distributors of software may accept certain responsibilities with
+respect to end users, business partners and the like. While this license is
+intended to facilitate the commercial use of the Program, the Contributor who
+includes the Program in a commercial product offering should do so in a manner
+which does not create potential liability for other Contributors. Therefore, if
+a Contributor includes the Program in a commercial product offering, such
+Contributor ("Commercial Contributor") hereby agrees to defend and indemnify
+every other Contributor ("Indemnified Contributor") against any losses, damages
+and costs (collectively "Losses") arising from claims, lawsuits and other legal
+actions brought by a third party against the Indemnified Contributor to the
+extent caused by the acts or omissions of such Commercial Contributor in
+connection with its distribution of the Program in a commercial product
+offering. The obligations in this section do not apply to any claims or Losses
+relating to any actual or alleged intellectual property infringement. In order
+to qualify, an Indemnified Contributor must: a) promptly notify the Commercial
+Contributor in writing of such claim, and b) allow the Commercial Contributor to
+control, and cooperate with the Commercial Contributor in, the defense and any
+related settlement negotiations. The Indemnified Contributor may participate in
+any such claim at its own expense.
+
+For example, a Contributor might include the Program in a commercial product
+offering, Product X. That Contributor is then a Commercial Contributor. If that
+Commercial Contributor then makes performance claims, or offers warranties
+related to Product X, those performance claims and warranties are such
+Commercial Contributor's responsibility alone. Under this section, the
+Commercial Contributor would have to defend claims against the other
+Contributors related to those performance claims and warranties, and if a court
+requires any other Contributor to pay any damages as a result, the Commercial
+Contributor must pay those damages.
+
+5. NO WARRANTY
+
+EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, THE PROGRAM IS PROVIDED ON AN
+"AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR
+IMPLIED INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE,
+NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. Each
+Recipient is solely responsible for determining the appropriateness of using and
+distributing the Program and assumes all risks associated with its exercise of
+rights under this Agreement , including but not limited to the risks and costs
+of program errors, compliance with applicable laws, damage to or loss of data,
+programs or equipment, and unavailability or interruption of operations.
+
+6. DISCLAIMER OF LIABILITY
+
+EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, NEITHER RECIPIENT NOR ANY
+CONTRIBUTORS SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOST
+PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+OUT OF THE USE OR DISTRIBUTION OF THE PROGRAM OR THE EXERCISE OF ANY RIGHTS
+GRANTED HEREUNDER, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+7. GENERAL
+
+If any provision of this Agreement is invalid or unenforceable under applicable
+law, it shall not affect the validity or enforceability of the remainder of the
+terms of this Agreement, and without further action by the parties hereto, such
+provision shall be reformed to the minimum extent necessary to make such
+provision valid and enforceable.
+
+If Recipient institutes patent litigation against any entity (including a
+cross-claim or counterclaim in a lawsuit) alleging that the Program itself
+(excluding combinations of the Program with other software or hardware)
+infringes such Recipient's patent(s), then such Recipient's rights granted under
+Section 2(b) shall terminate as of the date such litigation is filed.
+
+All Recipient's rights under this Agreement shall terminate if it fails to
+comply with any of the material terms or conditions of this Agreement and does
+not cure such failure in a reasonable period of time after becoming aware of
+such noncompliance. If all Recipient's rights under this Agreement terminate,
+Recipient agrees to cease use and distribution of the Program as soon as
+reasonably practicable. However, Recipient's obligations under this Agreement
+and any licenses granted by Recipient relating to the Program shall continue and
+survive.
+
+Everyone is permitted to copy and distribute copies of this Agreement, but in
+order to avoid inconsistency the Agreement is copyrighted and may only be
+modified in the following manner. The Agreement Steward reserves the right to
+publish new versions (including revisions) of this Agreement from time to time.
+No one other than the Agreement Steward has the right to modify this Agreement.
+The Eclipse Foundation is the initial Agreement Steward. The Eclipse Foundation
+may assign the responsibility to serve as the Agreement Steward to a suitable
+separate entity. Each new version of the Agreement will be given a
+distinguishing version number. The Program (including Contributions) may always
+be distributed subject to the version of the Agreement under which it was
+received. In addition, after a new version of the Agreement is published,
+Contributor may elect to distribute the Program (including its Contributions)
+under the new version. Except as expressly stated in Sections 2(a) and 2(b)
+above, Recipient receives no rights or licenses to the intellectual property of
+any Contributor under this Agreement, whether expressly, by implication,
+estoppel or otherwise. All rights in the Program not expressly granted under
+this Agreement are reserved.
+
+This Agreement is governed by the laws of the State of New York and the
+intellectual property laws of the United States of America. No party to this
+Agreement will bring a legal action under this Agreement more than one year
+after the cause of action arose. Each party waives its rights to a jury trial in
+any resulting litigation.
+
+
+
+Eclipse Distribution License Version 1.0
+
+Copyright (c) 2007, Eclipse Foundation, Inc. and its licensors.
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice,
+this list of conditions and the following disclaimer in the documentation and/or
+other materials provided with the distribution.
+    * Neither the name of the Eclipse Foundation, Inc. nor the names of its
+contributors may be used to endorse or promote products derived from this
+software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
 
 
 ===
@@ -7786,43 +7920,6 @@ without express or implied warranty.
 
 ===
 ======
-========================= MIT-java-grammar =========================
-
-Copyright (c) 2014 GitHub Inc.
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
---------------------------------------------------------------------
-
-This package was derived from a TextMate bundle located at
-https://github.com/textmate/java.tmbundle and distributed under the following
-license, located in `README.mdown`:
-
-Permission to copy, use, modify, sell and distribute this
-software is granted. This software is provided "as is" without
-express or implied warranty, and with no claim as to its
-suitability for any purpose.
-
-
-===
-======
 ========================= MIT-jquery =========================
 
 Copyright (c) 2011 John Resig, http://jquery.com/
@@ -8414,6 +8511,15 @@ recognized.
 
 ===
 ======
+========================= PublicDomain-TangoProject =========================
+
+====== license text follows
+
+The icons in this repository are herefore released into the Public Domain.
+
+
+===
+======
 ========================= UPL =========================
 ====== The following are the NOTICEs pertaining to components using this license. For the full license text, please see the license text below the NOTICEs
 
@@ -8577,6 +8683,10 @@ publicity pertaining to the work without specific, written prior permission.
 Title to copyright in this work will at all times remain with copyright 
 holders.
 
+------------------ END OF NetBeans LICENSE --------------------
+
+===
+======
 
 Dependency: jsonc-parser
 =======================
@@ -8610,37 +8720,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ------------------ END OF DEPENDENCY LICENSE --------------------
-
-Dependency: VS Code tooling for localizing Visual Studio Code extensions
-========================================================================
-
------------------- START OF DEPENDENCY LICENCE --------------------
-- @vscode/l10n
-
-    MIT License
-
-    Copyright (c) Microsoft Corporation.
-
-    Permission is hereby granted, free of charge, to any person obtaining a copy
-    of this software and associated documentation files (the "Software"), to deal
-    in the Software without restriction, including without limitation the rights
-    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-    copies of the Software, and to permit persons to whom the Software is
-    furnished to do so, subject to the following conditions:
-
-    The above copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software.
-
-    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE
-
------------------- END OF DEPENDENCY LICENCE --------------------
-
 
 Dependency: VS Code Debug Protocol and Debug Adapter
 ====================================================
@@ -8721,8 +8800,8 @@ under which Microsoft received such Third Party Code are set out below. This Thi
 to you under their original license terms set forth below.  Microsoft reserves all other rights not expressly
 granted, whether by implication, estoppel or otherwise.
 1. DefinitelyTyped version 0.0.1 (https://github.com/borisyankov/DefinitelyTyped)
-2. semver version 6.3.0 (https://github.com/npm/node-semver)
-3. minimatch version 3.0.4 (https://github.com/isaacs/minimatch)
+2. semver version 7.3.7 (https://github.com/npm/node-semver)
+3. minimatch version 5.1.0 (https://github.com/isaacs/minimatch)
 
 %% DefinitelyTyped NOTICES AND INFORMATION BEGIN HERE
 =========================================
@@ -8773,7 +8852,7 @@ END OF semver NOTICES AND INFORMATION
 =========================================
 The ISC License
 
-Copyright (c) Isaac Z. Schlueter and Contributors
+Copyright (c) 2011-2023 Isaac Z. Schlueter and Contributors
 
 Permission to use, copy, modify, and/or distribute this software for any
 purpose with or without fee is hereby granted, provided that the above
@@ -8899,7 +8978,7 @@ THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 -------- Dependency
 minimatch
 -------- Copyrights
-Copyright (c) Isaac Z. Schlueter and Contributors
+Copyright (c) 2011-2023 Isaac Z. Schlueter and Contributors
 
 -------- Dependency
 semver
@@ -8969,3 +9048,110 @@ Copyright 1997-2006 Sun Microsystems, Inc.
 
 
 ------------------ END OF DEPENDENCY LICENSE --------------------
+
+Dependency: ajv
+===============
+
+------------------ START OF DEPENDENCY LICENSE --------------------
+The MIT License (MIT)
+
+Copyright (c) 2015-2021 Evgeny Poberezkin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------ END OF DEPENDENCY LICENSE --------------------
+
+Dependency: nbformat.v4.5.schema.json
+====================
+Accessible at: vscode/src/notebooks/nbformat.v4.5.d7.schema.json
+Modified from source at: https://github.com/jupyter/nbformat/blob/main/nbformat/v4/nbformat.v4.5.schema.json
+License: BSD 3-Clause License
+
+------------------ START OF DEPENDENCY LICENSE --------------------
+BSD 3-Clause License
+
+- Copyright (c) 2001-2015, IPython Development Team
+- Copyright (c) 2015-, Jupyter Development Team
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+------------------ END OF DEPENDENCY LICENSE --------------------
+
+vscode/src/localiser.ts
+=======================
+Accessible at: vscode/src/localiser.ts
+
+- @vscode/l10n
+This file includes portions derived from the Localization tooling for Visual Studio Code
+@vscode/l10n software developed at Microsoft Corporation licensed under the MIT License.
+
+Derived from source at: https://github.com/microsoft/vscode-l10n/blob/57b5918f3b247a03387432037669e8ae5aff886b/l10n/src/main.ts#L222
+License: MIT License
+
+------------------ START OF DEPENDENCY LICENSE --------------------
+MIT License
+
+Copyright (c) Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE
+
+------------------ END OF DEPENDENCY LICENSE --------------------
+
+

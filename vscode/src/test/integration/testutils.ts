@@ -253,7 +253,8 @@ export const runShellCommand = async (command: string, folderPath: string) => {
 export async function gradleInitJavaApplication(folder: string) {
 	const basePackage = "org.yourCompany.yourProject";
 
-	const projectPath = path.join(folder);
+	const rootProjectPath = path.join(folder);
+	const projectPath = path.join(rootProjectPath, "yourProject");
 	const srcMainPath = path.join(
 		projectPath,
 		"src",
@@ -272,6 +273,7 @@ export async function gradleInitJavaApplication(folder: string) {
 
 	try {
 		// Create directories
+		await fs.promises.mkdir(rootProjectPath, { recursive: true });
 		await fs.promises.mkdir(projectPath, { recursive: true });
 		await fs.promises.mkdir(srcMainPath, { recursive: true });
 		await fs.promises.mkdir(resourcesPath, { recursive: true });
@@ -283,7 +285,7 @@ export async function gradleInitJavaApplication(folder: string) {
 			SAMPLE_BUILD_GRADLE
 		);
 		await fs.promises.writeFile(
-			path.join(projectPath, "settings.gradle"),
+			path.join(rootProjectPath, "settings.gradle"),
 			SAMPLE_SETTINGS_GRADLE
 		);
 		// Create Java main file
@@ -347,7 +349,7 @@ export const awaitClient = async () : Promise<NbLanguageClient> => {
 }
 
 export function findClusters(myPath : string): string[] {
-    let clusters = [];
+    let clusters:string[] = [];
     for (let e of vscode.extensions.all) {
         if (e.extensionPath === myPath) {
             continue;
@@ -433,17 +435,30 @@ export function checkL10nUsageInFiles(dirPath: string, ignoredDirEntriesNames: S
     return result;
 }
 
+export function checkConfigurationsLocalisation(configurations: any, validKeys: Set<string>): boolean {
+	let localized: boolean = true;
+	for (const configuration of configurations) {
+		if (!checkConfigurationLocalisation(configuration, validKeys)) localized = false;
+	}
+	return localized;
+}
 
 export function checkConfigurationLocalisation(configuration: any, validKeys: Set<string>): boolean {
-    let localized: boolean = true;
-    const configPropertiesIds = Object.keys(configuration.properties);
-    const propertiesLocalisableFields = ["description", "enumDescriptions"];
-    let property: any;
-    for (const propertyId of configPropertiesIds) {
-        property = configuration.properties[propertyId];
-        if (!isLocalizedObj(property, propertiesLocalisableFields, propertyId, "Configuration Property", validKeys)) localized = false;
-    }
-    return localized;
+	let localized: boolean = true;
+	let id = configuration.id;
+	let title = configuration.title;
+	if (!isLocalizedVal(title)) {
+		console.log(`Configuration with id ${id} has unlocalized title , title: ${title}`)
+		localized = false;
+	}
+	const configPropertiesIds = Object.keys(configuration.properties);
+	const propertiesLocalisableFields = ["description", "enumDescriptions"];
+	let property: any;
+	for (const propertyId of configPropertiesIds) {
+		property = configuration.properties[propertyId];
+		if (!isLocalizedObj(property, propertiesLocalisableFields, propertyId, `Configuration Property of configuration with id ${id}`, validKeys)) localized = false;
+	}
+	return localized;
 }
 
 export function checkDebuggersLocalisation(debuggers: any, validKeys: Set<string>): boolean {
