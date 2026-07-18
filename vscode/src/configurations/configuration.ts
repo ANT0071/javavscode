@@ -1,5 +1,5 @@
 /*
-  Copyright (c) 2023-2024, Oracle and/or its affiliates.
+  Copyright (c) 2023-2026, Oracle and/or its affiliates.
 
   Licensed under the Apache License, Version 2.0 (the "License");
   you may not use this file except in compliance with the License.
@@ -31,7 +31,15 @@ export const configKeys = {
     verbose: 'verbose',
     userdir: 'userdir',
     revealInActivteProj: "revealActiveInProjects",
+    notebookClasspath: "notebook.classpath",
+    notebookModulepath: "notebook.modulepath",
+    notebookAddModules: "notebook.addmodules",
+    notebookEnablePreview: "notebook.enablePreview",
+    notebookImplicitImports: "notebook.implicitImports",
+    notebookProjectMapping: "notebook.projects.mapping",
+    notebookVmOptions: "notebook.vmOptions",
     telemetryEnabled: 'telemetry.enabled',
+    mavenUserSettings: 'maven.userSettings'
 };
 
 export const builtInConfigKeys = {
@@ -52,8 +60,31 @@ export const userConfigsListenedByServer = [
     appendPrefixToCommand(configKeys.hintPrefs),
     appendPrefixToCommand(configKeys.formatPrefs),
     appendPrefixToCommand(configKeys.importPrefs),
+    appendPrefixToCommand(configKeys.notebookClasspath),
+    appendPrefixToCommand(configKeys.notebookModulepath),
+    appendPrefixToCommand(configKeys.notebookAddModules),
+    appendPrefixToCommand(configKeys.notebookEnablePreview),
+    appendPrefixToCommand(configKeys.notebookImplicitImports),
+    appendPrefixToCommand(configKeys.notebookProjectMapping),
+    appendPrefixToCommand(configKeys.notebookVmOptions),
     appendPrefixToCommand(configKeys.projectJdkHome),
     appendPrefixToCommand(configKeys.runConfigVmOptions),
-    appendPrefixToCommand(configKeys.runConfigCwd)
+    appendPrefixToCommand(configKeys.runConfigCwd),
+    appendPrefixToCommand(configKeys.mavenUserSettings)
 ];
 
+export const configsThatNeedAdditionalResolver: string[] = [
+    appendPrefixToCommand(configKeys.projectJdkHome),
+    appendPrefixToCommand(configKeys.jdkHome),
+    appendPrefixToCommand(configKeys.notebookClasspath),
+    appendPrefixToCommand(configKeys.notebookModulepath),
+    appendPrefixToCommand(configKeys.notebookAddModules),
+    appendPrefixToCommand(configKeys.notebookEnablePreview),
+    appendPrefixToCommand(configKeys.notebookImplicitImports),
+    appendPrefixToCommand(configKeys.notebookVmOptions),
+    appendPrefixToCommand(configKeys.runConfigVmOptions),
+    appendPrefixToCommand(configKeys.runConfigCwd),
+    appendPrefixToCommand(configKeys.runConfigArguments),
+    appendPrefixToCommand(configKeys.runConfigEnv),
+    appendPrefixToCommand(configKeys.lspVmOptions)
+];
