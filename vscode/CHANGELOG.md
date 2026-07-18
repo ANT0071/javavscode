@@ -1,8 +1,5 @@
-# Change Log
-
 <!--
-
-    Copyright (c) 2023-2025, Oracle and/or its affiliates.
+    Copyright (c) 2023-2026, Oracle and/or its affiliates.
 
     Licensed to the Apache Software Foundation (ASF) under one
     or more contributor license agreements.  See the NOTICE file
@@ -22,6 +19,134 @@
     under the License.
 
 -->
+# Change Log
+
+## Version 26.0.0
+### What's Changed
+#### Enhancements
+* Added support for [VS Code variables](https://code.visualstudio.com/docs/reference/variables-reference) in selected extension settings
+    * Run Configuration settings [#575](https://github.com/oracle/javavscode/pull/575)
+    * Other settings, including JDK Home and Notebook options [#579](https://github.com/oracle/javavscode/pull/579)
+* Allowed users to configure formatter settings directly in the VS Code extension [#569](https://github.com/oracle/javavscode/pull/569)
+    * See [Java formatting preferences](https://github.com/oracle/javavscode/wiki/Java-formatting-preferences) for available NetBeans formatter options
+* Added a configurable *settings.xml* path for Maven projects [#581](https://github.com/oracle/javavscode/pull/581)
+* Upgraded NetBeans to version 29 [#573](https://github.com/oracle/javavscode/pull/573)
+    * Key updates:
+        * Upgraded Gradle tooling to version 9
+        * Improved LSP settings management
+        * Improved stability and performance of Java support
+
+#### Bug Fixes
+* Fixed synchronization of Run Configurations between *settings.json* and the UI panel [#575](https://github.com/oracle/javavscode/pull/575)
+
+#### Other Changes
+* Updated JDK Downloader interface labels [#580](https://github.com/oracle/javavscode/pull/580)
+* Upgraded outdated Node modules [#572](https://github.com/oracle/javavscode/pull/572), [#577](https://github.com/oracle/javavscode/pull/577)
+* Updated openjdk download URL to 26.0.1 [#587](https://github.com/oracle/javavscode/pull/587)
+* Temporarily hide the `jdk.advanced.disable.nbjavac` setting in the VS Code settings UI [#594](https://github.com/oracle/javavscode/pull/594)
+* Translation of new messages to ja and zh-cn [#596](https://github.com/oracle/javavscode/pull/596)
+
+**Full Changelog**: https://github.com/oracle/javavscode/compare/v25.1.0...v26.0.0
+
+## Version 25.1.0
+### What's Changed
+#### Enhancements
+* JDK Downloader interface redesigned for improved usability [#554](https://github.com/oracle/javavscode/pull/554)
+    * [JAVAVSCODE-455] Makes it easier to download the latest Oracle JDK
+    * Added a separate command to *Select an installed JDK*
+* Grouped extension settings to make navigation easier in VS Code settings [#543](https://github.com/oracle/javavscode/pull/543)
+* Added Java Notebooks configuration to supply runtime JVM options for code cell execution [#547](https://github.com/oracle/javavscode/pull/547)
+* Upgrade to NetBeans 28 and backport of nb-javac from NetBeans 29 [#553](https://github.com/oracle/javavscode/pull/553)
+    * Allows running the extension on JDK26
+
+#### Other Changes
+* Translation of new messages to ja and zh-cn [#562](https://github.com/oracle/javavscode/pull/562)
+* Updated openjdk download URL to 26 [#570](https://github.com/oracle/javavscode/pull/570)
+
+**Full Changelog**: https://github.com/oracle/javavscode/compare/v25.0.1...v25.1.0
+
+## Version 25.0.1
+### What's Changed
+
+#### Bug Fixes
+* Clarified usage of the two vscode File URI APIs [#494](https://github.com/oracle/javavscode/pull/494), resolving:
+    - Notebook creation failure on Windows with no workspace
+    - Go To Test/Tested navigation failure
+* Fixed project context mapping for notebooks on Windows [#498](https://github.com/oracle/javavscode/pull/498)
+* Fixed refactor method parameters UI to display button icons (move up/down, delete, add) [#495](https://github.com/oracle/javavscode/pull/495)
+* Surfaced NetBeans Language Server warnings during refactoring to prevent unexpected results [#511](https://github.com/oracle/javavscode/pull/511)
+* Corrected class-name validation in "Create New File from Template":
+    - Allow `module-info`, `package-info`; disallow `.` [#496](https://github.com/oracle/javavscode/pull/496)
+    - Warn for `$` in names [#509](https://github.com/oracle/javavscode/pull/509)
+* [JAVAVSCODE-353] Fixed Run/Debug of main classes in Gradle test sources [#487](https://github.com/oracle/javavscode/pull/487)
+* [JAVAVSCODE-499] Fixed code completions for module imports [#502](https://github.com/oracle/javavscode/pull/502)
+* Fixed applying code suggestions when implemented methods require imports [#520](https://github.com/oracle/javavscode/pull/520)
+* Notebook code cell execution fixes:
+    - Input box dismissal no longer blocks future input [#501](https://github.com/oracle/javavscode/pull/501)
+    - Notebook kernel can be restarted after execution crash [#506](https://github.com/oracle/javavscode/pull/506)
+    - Show unresolved dependency warnings [#507](https://github.com/oracle/javavscode/pull/507)
+    - Set current working directory (CWD) to the notebook's directory [#508](https://github.com/oracle/javavscode/pull/508)
+* [JAVAVSCODE-486] Handled cache deletion failures to allow manual cleanup before NetBeans Language Server restart [#515](https://github.com/oracle/javavscode/pull/515)
+
+
+#### Other Changes
+* Removed microsoft/vscode-l10n dependency [#504](https://github.com/oracle/javavscode/pull/504)
+* Fixed NetBeans Language Server launch on Windows ARM64 with an x64 JDK [#513](https://github.com/oracle/javavscode/pull/513)
+* Updated openjdk25 URL to 25.0.2
+* Netbeans Language Server now honors project directory traversal settings when scanning for Gradle projects
+* Updated dependencies and removed unused modules
+
+**Full Changelog**: https://github.com/oracle/javavscode/compare/v25.0.0...v25.0.1
+
+## Version 25.0.0
+### What's Changed
+
+
+#### Enhancements
+* Introduction of Java Notebook  [#464](https://github.com/oracle/javavscode/pull/464)
+* Open JShell in project context [#464](https://github.com/oracle/javavscode/pull/464)
+* Upgrade to NB-27 [#456](https://github.com/oracle/javavscode/pull/456)
+    * Full JDK 25 support
+    * Inlined values inside debugger
+    * Improved Gradle 9 support 
+    * And more ...
+* Improved support for JDK 25
+    * Improved support for Module imports  [#474](https://github.com/oracle/javavscode/pull/474)
+    * Improved support for Compact source files [#466](https://github.com/oracle/javavscode/pull/466)
+* Backport of important patches from NB28  [#473](https://github.com/oracle/javavscode/pull/473)
+
+#### Bug Fixes
+* Fixed Run and Debug hanging when more than 2 main classes  in the project [#468](https://github.com/oracle/javavscode/pull/468)
+* Fixed "Launch Java App" related to launch app [#468](https://github.com/oracle/javavscode/pull/468)
+
+#### Other Changes
+* Updated openjdk25 URL to 25.0.1 [#488](https://github.com/oracle/javavscode/pull/488)
+* Translation of new messages to ja and zh-cn [#464](https://github.com/oracle/javavscode/pull/464) 
+* Graceful close handler implementation in Netbeans Language Server [#458](https://github.com/oracle/javavscode/pull/458)
+* Message labels updates and improvements [#471](https://github.com/oracle/javavscode/pull/471)
+
+
+**Full Changelog**: https://github.com/oracle/javavscode/compare/v24.1.1...v25.0.0
+
+## Version 24.1.1
+### What's Changed
+
+#### Bug Fixes
+* Standalone run output correction [#448](https://github.com/oracle/javavscode/pull/448)
+* Fix run/debug/test due to launch-config clashes [#432](https://github.com/oracle/javavscode/pull/432)
+* Updated the JavaLangFeatures feature name extractor to work with JDK25+ EA [#451](https://github.com/oracle/javavscode/pull/451)
+* Constructor init of java.lsp.server JavaPlatformProvider override [#453](https://github.com/oracle/javavscode/pull/453)
+* Extension restart fix [#433](https://github.com/oracle/javavscode/pull/433)
+* Fix formatting issue when there is erroneous if tree [#429](https://github.com/oracle/javavscode/pull/429)
+* Fixed project clean and project compile commands in the command palette [#438](https://github.com/oracle/javavscode/pull/438)
+* Fixed enable preview event field value for Gradle and Standalone projects [#452](https://github.com/oracle/javavscode/pull/452)
+
+#### Other Changes
+* Updated openjdk24 URL to 24.0.2 [#442](https://github.com/oracle/javavscode/pull/442)
+* Updated openjdk25 URL to 25 [#465](https://github.com/oracle/javavscode/pull/465)
+
+**Full Changelog**: https://github.com/oracle/javavscode/compare/v24.1.0...v24.1.1
+
 ## Version 24.1.0
 ### What's Changed
 

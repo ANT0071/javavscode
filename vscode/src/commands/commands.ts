@@ -1,5 +1,5 @@
 /*
-  Copyright (c) 2023-2024, Oracle and/or its affiliates.
+  Copyright (c) 2023-2026, Oracle and/or its affiliates.
 
   Licensed under the Apache License, Version 2.0 (the "License");
   you may not use this file except in compliance with the License.
@@ -22,7 +22,9 @@ export const extCommands = {
     newProject: appendPrefixToCommand('workspace.newproject'),
     openTest: appendPrefixToCommand('open.test'),
     deleteCache: appendPrefixToCommand('delete.cache'),
+    openLanguageServerUserDir: appendPrefixToCommand('open.userDir'),
     downloadJdk: appendPrefixToCommand('download.jdk'),
+    selectJdk: appendPrefixToCommand('select.jdk'),
     compileWorkspace: appendPrefixToCommand('workspace.compile'),
     cleanWorkspace: appendPrefixToCommand('workspace.clean'),
     compileProject: appendPrefixToCommand('project.compile'),
@@ -50,7 +52,11 @@ export const extCommands = {
     attachDebuggerConnector: appendPrefixToCommand("java.attachDebugger.connector"),
     attachDebuggerConfigurations: appendPrefixToCommand("java.attachDebugger.configurations"),
     loadWorkspaceTests: appendPrefixToCommand("load.workspace.tests"),
-    projectDeleteEntry: appendPrefixToCommand("foundProjects.deleteEntry")
+    projectDeleteEntry: appendPrefixToCommand("foundProjects.deleteEntry"),
+    createNotebook: appendPrefixToCommand("notebook.new"),
+    openJshellInProject: appendPrefixToCommand("jshell.project"),
+    notebookChangeProjectContext: appendPrefixToCommand("notebook.change.project"),
+    resetNotebookSession: appendPrefixToCommand("notebook.restart.kernel"),
 }
 
 export const builtInCommands = {
@@ -64,6 +70,8 @@ export const builtInCommands = {
     openSettings: 'workbench.action.openSettings',
     startDebug: 'workbench.action.debug.start',
     focusReplDebug: 'workbench.debug.action.focusRepl',
+    revealInExplorer:'revealInExplorer',
+    
 }
 
 export const nbCommands = {
@@ -83,5 +91,10 @@ export const nbCommands = {
     cleanWorkspace: appendPrefixToCommand('clean.workspace'),
     clearProjectCaches: appendPrefixToCommand('clear.project.caches'),
     javaProjectPackages: appendPrefixToCommand('java.get.project.packages'),
-    openStackTrace: appendPrefixToCommand('open.stacktrace')
+    openStackTrace: appendPrefixToCommand('open.stacktrace'),
+    executeNotebookCell: appendPrefixToCommand("jshell.execute.cell"),
+    interruptNotebookCellExecution: appendPrefixToCommand("jshell.interrupt.cell"),
+    openJshellInProject: appendPrefixToCommand("jshell.project.open"),
+    createNotebookProjectContext: appendPrefixToCommand("notebook.project.context"),
+    resetNotebookSession: appendPrefixToCommand("notebook.reset.session")
 }

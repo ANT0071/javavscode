@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-    Copyright (c) 2023-2025, Oracle and/or its affiliates.
+    Copyright (c) 2023-2026, Oracle and/or its affiliates.
 
     Licensed to the Apache Software Foundation (ASF) under one
     or more contributor license agreements.  See the NOTICE file
@@ -37,6 +37,10 @@
             patches/l10n/adding-java.lsp.server-ja-and-zh_CN.diff
             patches/l10n/24.1.0-release-content-changes.diff
             patches/l10n/24.1.0-previous-issues-fix.diff
+            patches/l10n/25.0.0-notebooks-l10n.diff
+            patches/l10n/25.0.1-release-l10n.diff
+            patches/l10n/25.1.0-release-l10n.diff
+            patches/l10n/26.0.0-release-l10n-cleanup.diff
         </string>
         <filterchain>
             <tokenfilter delimoutput=" ">
@@ -47,22 +51,18 @@
     <loadresource property="patch-files">
         <string>
             patches/6330.diff
-            patches/7610.diff
-            patches/8036-draft.diff
             patches/8038-draft.diff
-            patches/8210.diff
-            patches/8237.diff
-            patches/8242.diff
-            patches/8245.diff
-            patches/8255.diff
-            patches/8260.diff
-            patches/8280.diff
-            patches/8289.diff
             patches/7893-draft.diff
-            patches/8442-draft.diff
             patches/8460-draft.diff
-            patches/8470-draft.diff
-            patches/8484.diff
+            patches/8974-draft.diff
+            patches/9005-draft.diff
+            patches/9062.diff
+            patches/9254-draft.diff
+            patches/9263-draft.diff
+            patches/9282-draft.diff
+            patches/9290.diff
+            patches/9369.diff
+            patches/9377-draft.diff
             patches/disable-error-notification.diff
             patches/mvn-sh.diff
             patches/project-marker-jdk.diff
@@ -70,11 +70,12 @@
             patches/rename-debugger.diff
             patches/remove-db.diff
             patches/nbjavac-not-required.diff
-            patches/l10n-licence.diff
             patches/dev-dependency-licenses.diff
             patches/nb-telemetry.diff
             patches/change-method-parameters-refactoring-qualified-names.diff
-            patches/javavscode-375.diff
+            patches/updated-show-input-params.diff
+            patches/java-notebooks.diff
+            patches/formatOptions.diff
         </string>
         <filterchain>
             <tokenfilter delimoutput=" ">
@@ -283,8 +284,17 @@
         </exec>
 
         <antcall target="setup-vsce" inheritAll="true" />
+        <delete includeemptydirs="false">
+            <fileset dir="${basedir}/vscode/node_modules" defaultexcludes="false">
+                <include name="**/.*"/>
+            </fileset>
+            <dirset dir="${basedir}/vscode/node_modules" defaultexcludes="false">
+               <include name="**/.git"/>
+               <include name="**/.github"/>
+            </dirset>
+        </delete>
         <move todir="${basedir}/vscode/node_modules" includeemptydirs="false">
-            <fileset dir="${basedir}/vscode/node_modules">
+            <fileset dir="${basedir}/vscode/node_modules" casesensitive="false">
                 <include name="**/LICENSE"/>
                 <include name="**/NOTICE"/>
             </fileset>
